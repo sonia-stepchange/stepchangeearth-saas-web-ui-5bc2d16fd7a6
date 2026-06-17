@@ -1,6 +1,2 @@
 Entity Name,Parent Id,Parent Name,Entity Type,Cost Center,Department,Office Branch,Physical Location,Address,Upstream Leased,Downstream Leased,Country,State,City/Town,District,Region,Pincode,Opening Date,Closing Date,Entity Group,Customer Unique Identifier
-TC_SAN_01_HeadOffice,,,Office,CC001,Finance,HQ Branch,TRUE,123 MG Road Bengaluru Karnataka,FALSE,FALSE,India,Karnataka,Bengaluru,Bengaluru Urban,South,560001,2015-01-01,,Group A,CUID-SAN-001
-TC_SAN_02_RegionalATM,,TC_SAN_01_HeadOffice,ATM,CC002,Operations,South Branch,FALSE,45 Anna Salai Chennai Tamil Nadu,TRUE,FALSE,India,Tamil Nadu,Chennai,Chennai,South,600002,2018-01-04,,Group B,CUID-SAN-002
-TC_SAN_03_BackOffice,,TC_SAN_01_HeadOffice,BACK OFFICE,CC003,HR,West Branch,TRUE,78 Nariman Point Mumbai Maharashtra,FALSE,TRUE,India,Maharashtra,Mumbai,Mumbai Suburban,West,400021,2019-06-15,,Group A,CUID-SAN-003
-TC_SAN_04_BranchOffice,,TC_SAN_01_HeadOffice,Office,CC004,Sales,North Branch,FALSE,12 Connaught Place New Delhi,TRUE,TRUE,India,Delhi,New Delhi,Central Delhi,North,110001,2020-01-01,,Group C,CUID-SAN-004
-TC_SAN_05_DataCenter,,TC_SAN_01_HeadOffice,Office,CC005,IT,East Branch,TRUE,56 Park Street Kolkata West Bengal,FALSE,FALSE,India,West Bengal,Kolkata,Kolkata,East,700016,2021-07-01,,Group B,CUID-SAN-005
+TC_HeadOffice,,,Office,CC001,Finance,HQ Branch,TRUE,123 MG Road Bengaluru Karnataka,FALSE,FALSE,India,Karnataka,Bengaluru,Bengaluru Urban,South,560001,2015-01-01,,Group A,UUID-001
